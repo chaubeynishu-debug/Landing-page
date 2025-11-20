@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0d1117;
+  color: #f0f6fc;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: #161b22;
+}
+.hero .btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: #3b82f6;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 40px 20px;
+}
+.feature {
+  background: #1f2937;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 8px;
+  flex: 1 1 250px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.pricing {
+  text-align: center;
+  margin: 40px 20px;
+}
+.pricing-card {
+  display: inline-block;
+  background: #1f2937;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 8px;
+  min-width: 200px;
+  box-sizing: border-box;
+}
+
+.contact {
+  background: #161b22;
+  padding: 40px 20px;
+  text-align: center;
+}
+.contact input, .contact textarea {
+  width: 80%;
+  max-width: 400px;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: none;
+  box-sizing: border-box;
+}
+.contact button {
+  padding: 12px 25px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #111827;
+  color: #9aa4b2;
+}

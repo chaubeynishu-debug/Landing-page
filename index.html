@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Professional Landing Page by Nishu Choubey">
+<title>Landing Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+  <h1>Boost Your Business</h1>
+  <p>Professional landing page for startups and small businesses</p>
+  <a href="#contact" class="btn">Get Started</a>
+</header>
+
+<section class="features">
+  <div class="feature">
+    <h2>Responsive Design</h2>
+    <p>Works perfectly on all devices and screen sizes.</p>
+  </div>
+  <div class="feature">
+    <h2>Fast & Clean</h2>
+    <p>Optimized for speed and user experience.</p>
+  </div>
+  <div class="feature">
+    <h2>Easy to Customize</h2>
+    <p>Quick edits and integration for your brand.</p>
+  </div>
+</section>
+
+<section class="pricing">
+  <h2>Pricing</h2>
+  <div class="pricing-card">
+    <h3>Basic</h3>
+    <p>₹800 - Landing Page</p>
+  </div>
+  <div class="pricing-card">
+    <h3>Business</h3>
+    <p>₹2100 - Multi-section Website</p>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <form onsubmit="submitForm(event)">
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Email" required>
+    <textarea placeholder="Message" required></textarea>
+    <button type="submit">Send</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Nishu Choubey - Landing Page Demo</p>
+</footer>
+
+<script>
+function submitForm(e) {
+  e.preventDefault(); // page reload rokta hai
+  alert('Form submitted successfully!');
+}
+</script>
+
+</body>
+</html>
